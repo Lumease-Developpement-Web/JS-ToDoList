@@ -1,4 +1,4 @@
-# Welcome to the project "ToDo List!"  
+# Welcome to the project "ToDo List" !  
 
 This project is freely accessible. Feel free to contact me if you have any requests or specific ideas. 
 
@@ -24,31 +24,31 @@ Follow these instructions after creating a GitHub account:
 
 1. Open the terminal and enter:
 
-``bash
-git config --global user.name "YourUsername"
-git config --global user.email "your@mail.com"
-git config --global --list  # Checks that the username and email are correctly registered
+bash: 
+- 'git config --global user.name "YourUsername"'
+- 'git config --global user.email "your@mail.com"'
+- 'git config --global --list  # Checks that the username and email are correctly registered'
 
 Then, open the terminal and enter the following commands:
 
-cd Desktop/folder-name
-git add .
-git commit -m "Your commit message"
-git push -u origin main
+- 'cd Desktop/folder-name'
+- 'git add .'
+- 'git commit -m "Your commit message"'
+- 'git push -u origin main'
 
 From VS Code:
 
 Select "Bash" in the terminal, then enter:
-git add .
-git commit -m "Your commit message"
-git push -u origin main
+- 'git add .'
+- 'git commit -m "Your commit message"'
+- 'git push -u origin main'
 
 ## Auteur
 
 Lumease - 2026.
 
 -- 
-# Bienvenue sur le projet "ToDo List" !
+# Bienvenue sur le projet "Todo List" !
  
 Il est en libre accès, et vous trouverez toutes les informations relatives à son téléchargement ci dessous.
 N'hésitez pas à me contacter si vous avez des demandes ou des idées particulières.
